@@ -1,0 +1,10 @@
+{
+  "name": "Canasta - H\u0026F Scores v1.03 (Remix 1.02)",
+  "description": "Version stable 1.02 remix pour mise à jour de v1.03\nFeuille de pointage interactive pour Canasta Hand and Foot : manches, calculateur de cartes, tournois, classements et feuille vierge PDF.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
